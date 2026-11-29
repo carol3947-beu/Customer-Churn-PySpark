@@ -29,3 +29,6 @@ An end-to-end data analysis project focused on predicting customer churn for an 
 ## Tools Used
 - **Python** (PySpark, Pandas, Matplotlib)
 - **Google Colab**
+
+## View the Code
+👉 [Click here to view the full PySpark notebook in Google Colab](https://share.google/ngDbg7NUXRRGlS7Wt)
